@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TestGenerator.Console/TestGenerator.Console.csproj" />
+  <Project Path="TestGenerator.Core/TestGenerator.Core.csproj" />
+  <Project Path="TestGenerator.Tests/TestGenerator.Tests.csproj" />
+</Solution>
